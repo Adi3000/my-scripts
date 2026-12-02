@@ -30,7 +30,7 @@ services:
     env_file: /etc/default/zabbix
     volumes:
       - /etc/zabbix/docker/zabbix_agent2.d/plugins.d:/etc/zabbix/docker/zabbix_agent2.d/plugins.d:rw
-      - /etc/zabbix/docker/zabbix_agent2.d/zabbix_agent2.conf:/etc/zabbix/docker/zabbix_agent2.d/zabbix_agent2.conf:ro
+      - /etc/zabbix/docker/zabbix_agent2.conf:/etc/zabbix/docker/zabbix_agent2.conf:ro
       - /usr/libexec/zabbix/zabbix-agent2-plugin-postgresql:/usr/libexec/zabbix/zabbix-agent2-plugin-postgresql:ro
     networks:
       - zabbix
