@@ -29,8 +29,9 @@ services:
     restart: unless-stopped
     env_file: /etc/default/zabbix
     volumes:
-      - /etc/zabbix/zabbix_agent2.d/plugins.d/postgresql.conf:/etc/zabbix/zabbix_agent2.d/plugins.d/postgresql.conf
-      - /usr/libexec/zabbix/zabbix-agent2-plugin-postgresql:/usr/libexec/zabbix/zabbix-agent2-plugin-postgresql
+      - /etc/zabbix/docker/zabbix_agent2.d/plugins.d:/etc/zabbix/docker/zabbix_agent2.d/plugins.d:rw
+      - /etc/zabbix/docker/zabbix_agent2.d/zabbix_agent2.conf:/etc/zabbix/docker/zabbix_agent2.d/zabbix_agent2.conf:ro
+      - /usr/libexec/zabbix/zabbix-agent2-plugin-postgresql:/usr/libexec/zabbix/zabbix-agent2-plugin-postgresql:ro
     networks:
       - zabbix
       - postgres
