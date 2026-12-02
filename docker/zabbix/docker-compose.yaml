@@ -28,8 +28,9 @@ services:
     container_name: zabbix-agent
     restart: unless-stopped
     env_file: /etc/default/zabbix
-    ports:
-      - 10050:10050
+    volumes:
+      - /etc/zabbix/zabbix_agent2.d/plugins.d/postgresql.conf:/etc/zabbix/zabbix_agent2.d/plugins.d/postgresql.conf
+      - /usr/libexec/zabbix/zabbix-agent2-plugin-postgresql:/usr/libexec/zabbix/zabbix-agent2-plugin-postgresql
     networks:
       - zabbix
       - postgres
