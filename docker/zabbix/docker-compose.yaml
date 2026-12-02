@@ -32,6 +32,7 @@ services:
       - 10050:10050
     networks:
       - zabbix
+      - postgres
     depends_on:
       - zabbix-server
 
