@@ -16,7 +16,7 @@ services:
       - zigbee
 
   maman-zigbee:
-    image: ghcr.io/koenkk/zigbee2mqtt:2.14.3
+    image: ghcr.io/koenkk/zigbee2mqtt:2.14.4
     container_name: maman-zigbee
     restart: unless-stopped
     volumes:
