@@ -18,7 +18,8 @@ services:
     labels:
       - "traefik.enable=true"
     volumes:
-     - /etc/zabbix/certs:/usr/share/zabbix/conf/certs:ro      
+     - /etc/zabbix/certs:/usr/share/zabbix/conf/certs:ro
+     - /etc/zabbix/web/zabbix.conf.php:/etc/zabbix/web/zabbix.conf.php:ro     
     networks:
       - traefik
       - zabbix
