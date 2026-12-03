@@ -11,7 +11,7 @@ services:
      - zabbix
      - postgres
     volumes:
-     - /etc/zabbix/certs:/usr/share/zabbix/conf/certs
+     - /etc/zabbix/certs:/usr/share/zabbix/conf/certs:ro
   web:
     image: zabbix/zabbix-web-apache-pgsql:8.0-alpine-latest
     container_name: zabbix
