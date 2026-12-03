@@ -10,7 +10,7 @@ working_dir: docker/home-automation
 webhook_filter: ^refs/heads/main$
 ---
 name: immich
-working_dir: docker/immich
+working_dir: docker/immich/photos
 webhook_filter: ^refs/heads/main$
 ---
 name: isbg

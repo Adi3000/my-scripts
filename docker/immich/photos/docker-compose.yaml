@@ -1,0 +1,28 @@
+---
+services:
+  photos:
+    image: ghcr.io/immich-app/immich-server:v3.4.2
+    restart: unless-stopped
+    container_name: photos
+    env_file: /etc/default/immich
+    ports:
+      - '2283:2283'
+    volumes:
+      - /mnt/nanopi/data/nextcloud/shared/photos/upload:/usr/src/app/upload
+      - /mnt/nanopi/data/nextcloud/shared/photos/media:/mnt/nanopi/data/nextcloud/shared/photos/media
+      - /etc/localtime:/etc/localtime:ro
+    networks:
+      - traefik
+      - immich
+      - postgres
+
+networks:
+  traefik:
+    name: traefik
+    external: true
+  postgres:
+    name: postgres
+    external: true
+  immich:
+    name: immich
+    driver: bridge
