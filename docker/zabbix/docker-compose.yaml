@@ -17,6 +17,8 @@ services:
     env_file: /etc/default/zabbix
     labels:
       - "traefik.enable=true"
+    volumes:
+     - /etc/zabbix/certs:/usr/share/zabbix/conf/certs:ro      
     networks:
       - traefik
       - zabbix
