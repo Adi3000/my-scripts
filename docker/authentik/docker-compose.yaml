@@ -1,7 +1,7 @@
 ---
 services:
   server:
-    image: ghcr.io/goauthentik/server:2026.8.7
+    image: ghcr.io/goauthentik/server:2026.11.0@sha256:2621c13c611ef730d1c8bbc807bd4d7e2e786738347352f1c9cc05dcbd005398
     restart: unless-stopped
     container_name: authentik
     command: server
@@ -19,7 +19,7 @@ services:
     - authentik
 
   worker:
-    image: ghcr.io/goauthentik/server:2026.8.7
+    image: ghcr.io/goauthentik/server:2026.11.0@sha256:2621c13c611ef730d1c8bbc807bd4d7e2e786738347352f1c9cc05dcbd005398
     restart: unless-stopped
     container_name: authentik-worker
     volumes:
