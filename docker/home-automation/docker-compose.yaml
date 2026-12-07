@@ -67,6 +67,12 @@ services:
       - zigbee
       - traefik
 
+  ps4:
+    image: ghcr.io/chrisser73/ps4-host-offline-goldhen:latest@sha256:sha-398aa63
+    restart: unless-stopped
+    networks:
+      - traefik
+
 networks:
   zigbee:
     driver: bridge

@@ -3,7 +3,8 @@
   "extends": [
     "config:recommended",
     ":dependencyDashboard",
-    ":separateMajorReleases"
+    ":separateMajorReleases",
+    "docker:pinDigests"
   ],
   "labels": ["dependencies"],
   "automergeSchedule": ["* 10-14 * * *"],
