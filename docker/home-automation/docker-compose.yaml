@@ -68,7 +68,7 @@ services:
       - traefik
 
   goldhen:
-    image: ghcr.io/chrisser73/ps4-host-offline-goldhen:latest@sha256:sha-398aa63
+    image: ghcr.io/chrisser73/ps4-host-offline-goldhen:latest@sha256:6eb16c0f4061e3a95d7e6876e28ebf8ff22e5ed65a60806ae36d4959fea3ecaf
     container_name: goldhen
     restart: unless-stopped
     networks:
