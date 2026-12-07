@@ -67,8 +67,9 @@ services:
       - zigbee
       - traefik
 
-  ps4:
+  goldhen:
     image: ghcr.io/chrisser73/ps4-host-offline-goldhen:latest@sha256:sha-398aa63
+    container_name: goldhen
     restart: unless-stopped
     networks:
       - traefik
