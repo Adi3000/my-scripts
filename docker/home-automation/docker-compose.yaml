@@ -32,7 +32,7 @@ services:
       - traefik
 
   maman-ha:
-    image: homeassistant/home-assistant:2026.11.3
+    image: homeassistant/home-assistant:2026.12.1@sha256:fabc5f84d03dec802ed41cf744f6b66440d5b02a93ab5760d30e6b18d0abd630
     container_name: maman-ha
     restart: unless-stopped
     environment:
