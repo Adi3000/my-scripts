@@ -17,7 +17,7 @@ services:
 #      postgres
 #      -c shared_preload_libraries='pg_stat_statements' -c pg_stat_statements.track=all -c max_connections=200
   valkey:
-    image: valkey/valkey:9.2.1-alpine
+    image: valkey/valkey:9.2.2-alpine@sha256:ae04a5023e8dcdcf6aee74542ca38e1e55769bad888e7b2fb99c232b6a63b21a
     container_name: valkey
     restart: unless-stopped
     networks:
