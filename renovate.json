@@ -3,15 +3,19 @@
   "extends": [
     "config:recommended",
     ":dependencyDashboard",
-    ":separateMajorReleases",
-    "docker:pinDigests"
+    ":separateMajorReleases"
   ],
   "labels": ["dependencies"],
   "automergeSchedule": ["* 10-14 * * *"],
   "platformAutomerge": false,
   "packageRules": [
     {
-      "matchUpdateTypes": ["patch", "pin"],
+      "matchDatasources": ["docker"],
+      "matchCurrentValue": "latest",
+      "pinDigests": true
+    },
+    {
+      "matchUpdateTypes": ["patch"],
       "automerge": true
     },
     {
