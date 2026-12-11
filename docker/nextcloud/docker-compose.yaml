@@ -1,6 +1,6 @@
 services:
   nextcloud:
-    image: nextcloud:35.0.3-apache
+    image: nextcloud:35.0.4-apache@sha256:44580008a8e335bcaff0d0c4342e011389576b84c8593d01c1f335c158520447
     container_name: nextcloud
     restart: unless-stopped
     ports:
@@ -21,7 +21,7 @@ services:
     env_file: /etc/default/nextcloud
 
   nextcloud-cron:
-    image: nextcloud:35.0.3-apache
+    image: nextcloud:35.0.4-apache@sha256:44580008a8e335bcaff0d0c4342e011389576b84c8593d01c1f335c158520447
     container_name: nextcloud-cron
     restart: always
     command: ["busybox","crond","-f","-L","/dev/stdout"]
