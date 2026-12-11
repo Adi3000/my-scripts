@@ -1,6 +1,6 @@
 services:
   laprisedetete:
-    image: wordpress:7.1.5-fpm
+    image: wordpress:7.2.0-fpm@sha256:fcaf82ab23983b7fc35c76a513dcc9fb12bd9cde7a8ce2f1485bbf16169f22a2
     restart: unless-stopped
     container_name: laprisedetete
     volumes:
@@ -13,7 +13,7 @@ services:
       - wordpress
 
   lazapette:
-    image: wordpress:7.1.5-fpm
+    image: wordpress:7.2.0-fpm@sha256:fcaf82ab23983b7fc35c76a513dcc9fb12bd9cde7a8ce2f1485bbf16169f22a2
     restart: unless-stopped
     container_name: lazapette
     volumes:
@@ -26,7 +26,7 @@ services:
       - wordpress
 
   papadevgeek:
-    image: wordpress:7.1.5-fpm
+    image: wordpress:7.2.0-fpm@sha256:fcaf82ab23983b7fc35c76a513dcc9fb12bd9cde7a8ce2f1485bbf16169f22a2
     restart: unless-stopped
     container_name: papadevgeek
     volumes:
