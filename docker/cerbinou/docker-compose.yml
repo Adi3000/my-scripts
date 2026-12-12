@@ -2,7 +2,7 @@ version: "3.3"
 services:
   whisper:
     profiles: [fallback]
-    image: onerahmet/openai-whisper-asr-webservice:latest
+    image: onerahmet/openai-whisper-asr-webservice:latest@sha256:fd36d1c44e4509720b0c4c578e62b62d72b76be194a79a680958b2a548d4070b
     container_name: whisper
     environment:
       - ASR_MODEL=base

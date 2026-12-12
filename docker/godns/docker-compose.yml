@@ -1,7 +1,7 @@
 version: "3.3"
 services:
   godns-cano:
-    image: timothyye/godns:latest
+    image: timothyye/godns:latest@sha256:e0738934a67d696f405552a8e5f03ffaa759994edd29f498e8269703551a02cf
     container_name: godns-cano
     restart: unless-stopped
     environment:
@@ -11,7 +11,7 @@ services:
       - /etc/godns/cano-config.json:/config.json:ro
 
   godns-adi3000:
-    image: timothyye/godns:latest
+    image: timothyye/godns:latest@sha256:e0738934a67d696f405552a8e5f03ffaa759994edd29f498e8269703551a02cf
     container_name: godns-adi3000
     restart: unless-stopped
     environment:
