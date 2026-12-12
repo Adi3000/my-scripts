@@ -1,6 +1,6 @@
 services:
   moonlight:
-    image: mrcreativ3001/moonlight-web-stream:latest
+    image: mrcreativ3001/moonlight-web-stream:latest@sha256:773cc954a2eb0129dbb98dece5dfc62e39cc064db5419e3e967f612a74fe4756
     container_name: moonlight
     environment:
     - WEBRTC_NAT_1TO1_HOST=xx.xx.xx.xx
