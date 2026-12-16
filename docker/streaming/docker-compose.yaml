@@ -28,7 +28,21 @@ services:
     networks:
     - traefik
 
+  coturn:
+    image: coturn/coturn:4.19.1
+    container_name: coturn
+    restart: unless-stopped
+    volumes:
+      - /etc/coturn/turnserver.conf:/etc/turnserver.conf:ro
+    ports:
+      - "3478:3478/udp"
+    env_file:
+      - /etc/default/coturn
+
 networks:
+  postgres:
+    name: postgres
+    external: true
   traefik:
     name: traefik
     external: true
