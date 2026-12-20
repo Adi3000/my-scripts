@@ -1,6 +1,6 @@
 services:
   isbg:
-    image: user4711/isbg:v1.2.1
+    image: user4711/isbg:v1.3.0
     environment:
       TZ: Europe/Paris
       CRON_HOUR: 1
