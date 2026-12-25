@@ -41,10 +41,6 @@ name: traefik
 working_dir: docker/traefik
 webhook_filter: ^refs/heads/main$
 ---
-name: wordpress
-working_dir: docker/wordpress
-webhook_filter: ^refs/heads/main$
----
 name: zabbix
 working_dir: docker/zabbix
 webhook_filter: ^refs/heads/main$
