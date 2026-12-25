@@ -1,7 +1,7 @@
 services:
   doco-cd:
     container_name: doco-cd
-    image: ghcr.io/kimdre/doco-cd:0.145.0@sha256:a39a6cfd7fdb2b534c9a2e4d5602897fd9a1833213d3c133d3ce7bf146a8a5c6
+    image: ghcr.io/kimdre/doco-cd:0.145.0
     restart: unless-stopped
     env_file: "/etc/default/doco-cd"
     volumes:
