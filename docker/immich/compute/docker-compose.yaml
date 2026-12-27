@@ -1,7 +1,7 @@
 ---
 services:
   immich:
-    image: ghcr.io/immich-app/immich-server:v3.4.3
+    image: ghcr.io/immich-app/immich-server:v4.0.1
     restart: unless-stopped
     container_name: immich
     env_file: /etc/default/immich
